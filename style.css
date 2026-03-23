@@ -1,0 +1,69 @@
+.text-box h3:first-of-type {
+    color: pink;
+}
+
+#greycol {
+    color: grey;
+}
+
+.text-box div p {
+    color: red;
+}
+
+.text-box p:nth-of-type(4) {
+    color: green;
+}
+
+.yellow {
+    color: yellow;
+}
+
+/* Styles for lessons */
+.lessons-container {
+    margin-top: 20px;
+}
+
+.day {
+    margin-bottom: 20px;
+}
+
+.lessons {
+    list-style: none;
+    padding: 0;
+}
+
+.lessons li {
+    margin: 5px 0;
+}
+
+.monday a {
+    color: red;
+}
+
+.tuesday a {
+    color: blue;
+}
+
+.wednesday a {
+    color: green;
+}
+
+.thursday a {
+    color: orange;
+}
+
+.friday a {
+    color: purple;
+}
+a:hover {
+    background-color: yellow;
+    transition: transform 0.2s;
+}
+
+a:active {
+    transform: scale(0.9);
+}
+
+a:focus {
+    outline: 2px solid blue;
+}
